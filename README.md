@@ -18,7 +18,7 @@
 
 ###
 
-<p align="left">I'm GrueneKatze located in Austria<br><br>I build Minecraft server systems, develop custom plugins, and manage high-performance server infrastructure. My focus is on Java plugin development, backend systems, and scalable architectures for online communities.<br><br>I enjoy creating unique gameplay systems, automation tools, and optimized server environments.</p>
+<p align="left">I'm GreenFPS located in Austria<br><br>I build Minecraft server systems, develop custom plugins, and manage high-performance server infrastructure. My focus is on Java plugin development, backend systems, and scalable architectures for online communities.<br><br>I enjoy creating unique gameplay systems, automation tools, and optimized server environments.</p>
 
 ###
 
